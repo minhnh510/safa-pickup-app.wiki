@@ -24,7 +24,7 @@
 ## ĐĂNG NHẬP
 
 ### Bước 1: Mở ứng dụng
-- Tải ứng dụng thông qua Apple TestFlight: **https://apps.apple.com/vn/app/testflight/id899247664**
+- Tải ứng dụng thông qua Apple TestFlight: **https://testflight.apple.com/join/GNbJpMMx**
 - Mở ứng dụng **SAFA Pickup** 
 
 ### Bước 2: Nhập thông tin đăng nhập
